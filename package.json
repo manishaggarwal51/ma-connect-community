@@ -1,0 +1,11 @@
+{
+  "name": "ma-connect-community",
+  "version": "0.1.0",
+  "description": "Local delivery-receipt reconciliation and privacy-preserving reports for messaging integrations",
+  "private": true,
+  "type": "module",
+  "main": "./src/delivery.mjs",
+  "scripts": {"test":"node --test", "demo":"node src/cli.mjs examples/synthetic-receipts.csv"},
+  "engines": {"node": ">=20"},
+  "license": "MIT"
+}
